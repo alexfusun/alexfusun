@@ -1,42 +1,19 @@
 # Hi, I'm Alex 👋
 
-Aspiring Java & Spring Boot Backend Engineer passionate about building reliable software that solves real-world problems.
-
-I enjoy designing scalable backend systems, developing clean REST APIs, and working on software that has meaningful impact — especially in healthcare technology and system integrations.
-
-Currently focused on growing as a Java engineer while deepening my knowledge of:
-- Spring Boot
-- Microservices architecture
-- Distributed systems
-- Backend scalability and performance
-- Healthcare interoperability (HL7 & FHIR)
+Aspiring Java & Spring Boot backend engineer, currently building a SaaS platform for the MSP/IT sector and working my way toward distributed systems and clean API design. Previously at NTT Data and Dedalus, where I picked up enterprise integrations, healthcare interoperability (HL7 & FHIR), and a healthy respect for well-structured code.
 
 ---
 
-## 💼 Experience
+### Why Java in an AI-dominated world?
 
-### Technical Lead @ Monkinet
-Building and leading development of a SaaS platform for the MSP/IT sector, focusing on backend architecture, integrations, and scalable API design.
-
-### Software Engineer @ NTT Data
-Worked on enterprise solutions, process automation, and integrations for retail clients in Google Workspace environments.
-
-### Software Implementation Engineer @ Dedalus
-Developed healthcare software integrations using HL7 and FHIR standards, gaining hands-on experience with interoperability and healthcare data exchange.
+Java isn't the fastest to write or the trendiest to mention. But its nature pushes you toward structure — clear boundaries, explicit contracts, code that a team can reason about two years later. I'd rather build something that scales well than something that ships fast and collapses quietly. Spring Boot makes that feel less like ceremony and more like craft.
 
 ---
 
-## 🎯 Career Goals
+### What I'm focused on right now
 
-I’m especially interested in backend engineering roles where I can:
-- Continue developing deep expertise in Java and Spring Boot
-- Work on scalable and high-performance backend systems
-- Contribute to meaningful products in healthcare or data-driven industries
-- Learn from strong engineering teams and improve as a software engineer
+Spring Boot · REST API design · Microservices · Distributed systems · Backend scalability
 
 ---
 
-## 📫 Contact
-
-- LinkedIn: https://linkedin.com/in/alexfusun
-- Email: alexfusun@gmail.com
+📬 [alexfusun@gmail.com](mailto:alexfusun@gmail.com) · [LinkedIn](https://linkedin.com/in/alexfusun)
